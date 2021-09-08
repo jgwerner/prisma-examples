@@ -2,8 +2,8 @@
   "name": "typescript-graphql-fastify",
   "license": "MIT",
   "scripts": {
-    "start": "node dist/server",
-    "dev": "ts-node-dev --no-notify --respawn --transpile-only src/server"
+    "start": "node init && node dist/server",
+    "dev": "node init && ts-node-dev --no-notify --respawn --transpile-only src/server"
   },
   "dependencies": {
     "@prisma/client": "2.30.3",

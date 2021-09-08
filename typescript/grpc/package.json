@@ -1,7 +1,7 @@
 {
   "name": "typescript-grpc",
   "scripts": {
-    "dev": "ts-node ./server/server.ts",
+    "dev": "node init && ts-node ./server/server.ts",
     "seed": "ts-node prisma/seed.ts",
     "feed": "ts-node ./client/feed.ts",
     "filterPosts": "ts-node ./client/filterPosts.ts",

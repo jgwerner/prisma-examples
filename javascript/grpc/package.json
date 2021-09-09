@@ -1,7 +1,7 @@
 {
   "name": "node-grpc",
   "scripts": {
-    "dev": "node ./server/server.js",
+    "dev": "node init && node ./server/server.js",
     "seed": "node prisma/seed.js",
     "feed": "node ./client/feed.js",
     "filterPosts": "node ./client/filterPosts.js",

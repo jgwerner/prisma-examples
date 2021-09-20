@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "license": "MIT",
   "scripts": {
-    "dev": "node src/index.js"
+    "dev": "node init && node src/index.js"
   },
   "dependencies": {
     "@prisma/client": "3.0.2",

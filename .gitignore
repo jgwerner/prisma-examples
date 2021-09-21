@@ -20,7 +20,7 @@ misc/**/migrations/
 databases/**/migrations/
 experimental/**/*.db
 .next
-.vscode/
 .nuxt
 dev.db
 *.env*
+config.bat

@@ -1,7 +1,7 @@
 {
   "name": "typegraphql-example",
   "scripts": {
-    "dev": "ts-node-dev --no-notify --respawn --transpile-only src/index.ts"
+    "dev": "node init && ts-node-dev --no-notify --respawn --transpile-only src/index.ts"
   },
   "dependencies": {
     "@prisma/client": "3.2.0-dev.1",

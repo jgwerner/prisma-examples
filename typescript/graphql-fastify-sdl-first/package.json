@@ -1,8 +1,8 @@
 {
   "name": "graphql",
   "scripts": {
-    "start": "node dist/server",
-    "dev": "ts-node-dev --no-notify --respawn --transpile-only src/server"
+    "start": "node init && node dist/server",
+    "dev": "node init && ts-node-dev --no-notify --respawn --transpile-only src/server"
   },
   "prettier": {
     "semi": false,

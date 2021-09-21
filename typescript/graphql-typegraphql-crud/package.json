@@ -2,7 +2,7 @@
   "name": "graphql-typegraphql-crud",
   "version": "1.0.0",
   "scripts": {
-    "dev": "ts-node-dev --no-notify --respawn --transpile-only src/index.ts"
+    "dev": "node init && ts-node-dev --no-notify --respawn --transpile-only src/index.ts"
   },
   "dependencies": {
     "@prisma/client": "3.0.2-dev.1",
